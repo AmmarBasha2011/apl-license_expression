@@ -1,0 +1,20 @@
+{
+  "name": "license_expression",
+  "package": "license-expression",
+  "version": "1.0.0",
+  "title": "مكتبة license_expression — مكتبة license_expression للغة APL للغة APL",
+  "description": "مكتبة license_expression للغة APL. كلمات عربية للغة APL تلف حزمة license_expression.",
+  "entry": "license_expression_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "license-expression"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "license_expression"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-license_expression"
+}
